@@ -22,9 +22,7 @@ Price models trained on 97 sales I collected by hand across three very different
 
 I lead the PyPI release and DevOps stream on [Katabatic](https://github.com/datascience-works/Katabatic), an open-source Python framework for synthetic tabular data. My part is a gated release pipeline in GitHub Actions that tests across three operating systems before anything is published.
 
-### Currently building
 
-A tool for electronic music producers: drop in a track and it breaks down how each sound was made. It starts with a CNN trained on synthetic drum hits.
 
 ### Tools I use
 
