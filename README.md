@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi, I'm Akshit 👋
 
-<!--
-**Akshit307/Akshit307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineering student at Deakin University in Melbourne, finishing in October 2027 and heading towards AI and ML engineering.
 
-Here are some ideas to get you started:
+I like building something, load-testing it until it breaks, and working out why. My favourite projects are the ones where the numbers didn't say what I expected.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured work
+
+**[Smart Home Lighting System](https://github.com/Akshit307/smart_lighting)** · Node.js, AWS IoT Core, SQS, Lambda, DynamoDB
+A serverless IoT pipeline that controls lights from occupancy and flags lights left on in empty rooms. Under a 5,000-event burst, adding more Lambda capacity made the slowest messages *slower*. I traced that to how Lambda ramps up its SQS pollers and fixed it by batching events at the edge. The slowest 1% of messages went from 4.7 s to 1.0 s, and at 10,000 events nothing was dropped (the old path lost over 2,500).
+
+**[Heart attack prediction: reproducing a published paper](https://github.com/Akshit307/mlhd)** · Python, scikit-learn, XGBoost
+A 2025 paper reported 98.5% accuracy. When I reproduced it, I found 723 of its 1,025 records were duplicates, so test patients were leaking into training. On unique patients the same method scores about 84.6%. I then built LACS, a leakage-aware stacking method that holds up under fair evaluation.
+
+**[Robot Controller REST API](https://github.com/Akshit307/robot)** · C#, ASP.NET Core, PostgreSQL, EF Core
+A layered REST API with role-based authorisation, BCrypt/PBKDF2 password hashing, the repository pattern over ADO.NET and EF Core, and Swagger docs.
+
+**[Sydney house price predictor](https://github.com/Akshit307/sydneyhousevaluepredictorsit307)** · Python, scikit-learn, Streamlit
+Price models trained on 97 sales I collected by hand across three very different suburbs, served through a Streamlit app.
+
+### Open source
+
+I lead the PyPI release and DevOps stream on [Katabatic](https://github.com/datascience-works/Katabatic), an open-source Python framework for synthetic tabular data. My part is a gated release pipeline in GitHub Actions that tests across three operating systems before anything is published.
+
+### Currently building
+
+A tool for electronic music producers: drop in a track and it breaks down how each sound was made. It starts with a CNN trained on synthetic drum hits.
+
+### Tools I use
+
+Python · scikit-learn · PyTorch · JavaScript / Node.js · C# / .NET · AWS · Docker · GitHub Actions · PostgreSQL · MongoDB
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/akshit-bhullar-850546423) · bhullarakshit@gmail.com
