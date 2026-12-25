@@ -2,7 +2,6 @@
 
 I'm a software engineering student at Deakin University in Melbourne, finishing in October 2027 and heading towards AI and ML engineering.
 
-I like building something, load-testing it until it breaks, and working out why. My favourite projects are the ones where the numbers didn't say what I expected.
 
 ### Featured work
 
